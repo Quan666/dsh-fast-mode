@@ -1,7 +1,7 @@
 {
   "name": "dsh-fast-mode",
-  "version": "1.0.0",
-  "description": "Request faster inference from the conversation composer on supported model routes.",
+  "version": "0.1.0",
+  "description": "Toggle Fast mode for OpenAI (Codex) and Claude in DeepSeek Harness without changing reasoning effort.",
   "private": true,
   "type": "module",
   "engines": { "dsh": "^0.3.0-alpha.1" },
@@ -13,7 +13,7 @@
     "./locale/*.json": "./locale/*.json",
     "./icon": "./icon.svg"
   },
-  "files": ["*.js", "cordis.patch.yml", "locale/*.json", "icon.svg", "README.md"],
+  "files": ["*.js", "cordis.patch.yml", "locale/*.json", "icon.svg", "README.md", "README.en.md", "docs/fast-mode.webp"],
   "dsh": {
     "bundle": { "patch": "./cordis.patch.yml" },
     "client": {
