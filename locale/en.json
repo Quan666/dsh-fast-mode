@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Fast mode",
+    "description": "Click the lightning bolt in the composer to request faster generation without lowering reasoning effort. Availability and extra charges depend on your gateway and provider. Turn it off to stop adding speed parameters."
+  }
+}

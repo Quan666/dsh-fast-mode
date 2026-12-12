@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="dsh-fast-bolt" gradientUnits="userSpaceOnUse" x1="14" y1="7" x2="22" y2="28">
+      <stop stop-color="#AC60FF"/>
+      <stop offset="1" stop-color="#4948E9"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#dsh-fast-bolt)" d="M20.5 6.7C21.3 5.8 22.8 6.5 22.5 7.7L20.4 15H26C27 15 27.5 16.2 26.8 17L15.5 29.3C14.7 30.2 13.2 29.5 13.5 28.3L15.6 21H10C9 21 8.5 19.8 9.2 19Z"/>
+</svg>
