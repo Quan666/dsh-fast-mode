@@ -10,7 +10,7 @@ Click the lightning bolt next to the model name. A gray outline means off; a sol
 
 ## Install
 
-1. [Download v0.1.0](https://github.com/Quan666/dsh-fast-mode/archive/refs/tags/v0.1.0.zip) and extract it to a permanent location. No build step is needed.
+1. [Download the latest stable ZIP](https://github.com/Quan666/dsh-fast-mode/releases/latest/download/dsh-fast-mode.zip) and extract it to a permanent location. No build step is needed. If no stable release is available yet, [download the main branch ZIP](https://github.com/Quan666/dsh-fast-mode/archive/refs/heads/main.zip).
 2. In DeepSeek Harness, open **Plugins → Add plugin**. Select the local directory containing `package.json` and enable the plugin.
 3. Choose a supported model and click the bolt or enter `/fast on`.
 

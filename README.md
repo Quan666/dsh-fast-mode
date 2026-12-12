@@ -5,7 +5,7 @@
 <p align="center">在 DeepSeek Harness 里，一键切换 <strong>OpenAI（Codex）和 Claude 的 Fast 模式</strong>。</p>
 
 <p align="center">
-  <a href="https://github.com/Quan666/dsh-fast-mode/tree/v0.1.0"><img alt="版本 v0.1.0" src="https://img.shields.io/badge/version-v0.1.0-8954ed"></a>
+  <a href="https://github.com/Quan666/dsh-fast-mode/releases"><img alt="GitHub Releases" src="https://img.shields.io/badge/GitHub-Releases-8954ed"></a>
   <a href="https://github.com/deepseek-ai/deepseek-harness"><img alt="DSH 0.3.0-alpha.1" src="https://img.shields.io/badge/DSH-0.3.0--alpha.1-4169e1"></a>
 </p>
 
@@ -19,7 +19,7 @@
 
 ## 安装
 
-1. [下载 v0.1.0 源码 ZIP](https://github.com/Quan666/dsh-fast-mode/archive/refs/tags/v0.1.0.zip)，解压到准备长期保留的位置。无需编译。
+1. [下载最新稳定版 ZIP](https://github.com/Quan666/dsh-fast-mode/releases/latest/download/dsh-fast-mode.zip)，解压到准备长期保留的位置，无需编译。若尚未发布稳定版，可[下载主分支源码 ZIP](https://github.com/Quan666/dsh-fast-mode/archive/refs/heads/main.zip)。
 2. 在 DeepSeek Harness 中打开 **插件 → 添加插件**，选择本地目录，指向包含 `package.json` 的文件夹并启用插件。
 3. 在对话里选择下表支持的模型，点击闪电，或输入 `/fast on`。
 
